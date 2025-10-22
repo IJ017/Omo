@@ -1,0 +1,18 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.hero-bg {
+    background-image: url(./images/counter.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.overlay {
+    height: 100vh;
+    background-color: #000000;
+    opacity: 0.5;
+}
